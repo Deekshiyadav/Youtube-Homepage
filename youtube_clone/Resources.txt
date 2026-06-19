@@ -1,0 +1,111 @@
+======================================================
+          SUBSCRIBE FOR MORE COURSES
+======================================================
+
+
+USEFUL RESOURCES FOR YOUTUBE CLONE PROJECT
+==========================================
+
+FONTS & ICONS
+--------------
+• Google Fonts - Roboto: https://fonts.google.com/specimen/Roboto
+• YouTube Brand Resources: https://www.youtube.com/howyoutubeworks/resources/brand-resources/
+• Feather Icons (SVG): https://feathericons.com/
+• Hero Icons: https://heroicons.com/
+• Iconify: https://iconify.design/
+
+HTML & CSS REFERENCES
+----------------------
+• MDN Web Docs: https://developer.mozilla.org/en-US/
+• CSS-Tricks: https://css-tricks.com/
+• Can I Use (Browser Support): https://caniuse.com/
+• CSS Grid Generator: https://cssgrid-generator.netlify.app/
+• Flexbox Froggy (Game): https://flexboxfroggy.com/
+• Grid Garden (Game): https://cssgridgarden.com/
+
+RESPONSIVE DESIGN
+-----------------
+• Viewport Meta Tag: https://developer.mozilla.org/en-US/docs/Web/HTML/Viewport_meta_tag
+• Media Queries Guide: https://css-tricks.com/a-complete-guide-to-css-media-queries/
+• Responsive Images: https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images
+
+COLOR PALETTES
+---------------
+• Colors Used in This Project:
+  - Light Gray Background: #eeeeee (search bar, mic button, filter pills)
+  - Black: black (active filter background)
+  - White: white (active filter text, duration text)
+  - Medium Gray Text: rgb(92, 92, 92) (video metadata)
+  - Semi-transparent Black: #0000008b (duration overlay background)
+
+• YouTube Official Brand Colors (for reference):
+  - Red: #FF0000
+  - Dark: #282828
+  - Light Gray: #F9F9F9
+  - Medium Gray: #606060
+
+• Color Tools:
+  - Coolors.co: https://coolors.co/
+  - Adobe Color: https://color.adobe.com/
+
+IMAGES & MEDIA
+--------------
+• Unsplash (Free Photos): https://unsplash.com/
+• Pexels (Free Photos): https://pexels.com/
+• TinyPNG (Image Compression): https://tinypng.com/
+• SVGOMG (SVG Optimization): https://jakearchibald.github.io/svgomg/
+
+DEVELOPMENT TOOLS
+-----------------
+• VS Code: https://code.visualstudio.com/
+• Live Server Extension
+• Chrome DevTools: https://developer.chrome.com/docs/devtools/
+• Firefox Developer Tools: https://developer.mozilla.org/en-US/docs/Tools
+
+TUTORIALS & LEARNING
+---------------------
+• FreeCodeCamp: https://www.freecodecamp.org/
+• W3Schools: https://www.w3schools.com/
+• Codecademy: https://www.codecademy.com/
+• YouTube HTML/CSS Tutorials: Search "HTML CSS tutorial"
+• Kevin Powell (CSS Expert): https://www.youtube.com/@KevinPowell
+
+ACCESSIBILITY
+-------------
+• WebAIM: https://webaim.org/
+• WAVE Web Accessibility Evaluator: https://wave.webaim.org/
+• Color Contrast Checker: https://webaim.org/resources/contrastchecker/
+• ARIA Labels Guide: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA
+
+PERFORMANCE
+-----------
+• Google PageSpeed Insights: https://pagespeed.web.dev/
+• GTmetrix: https://gtmetrix.com/
+• WebPageTest: https://www.webpagetest.org/
+• Lighthouse: https://developers.google.com/web/tools/lighthouse
+
+JAVASCRIPT (For Future Enhancements)
+-------------------------------------
+• JavaScript.info: https://javascript.info/
+• Eloquent JavaScript: https://eloquentjavascript.net/
+• MDN JavaScript Guide: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+• YouTube API: https://developers.google.com/youtube/v3
+
+DEPLOYMENT
+----------
+• GitHub Pages: https://pages.github.com/
+• Netlify: https://www.netlify.com/
+• Vercel: https://vercel.com/
+
+INSPIRATION & DESIGN
+--------------------
+• Dribbble: https://dribbble.com/
+• Behance: https://www.behance.net/
+• CodePen: https://codepen.io/
+• CSS Design Awards: https://www.cssdesignawards.com/
+
+BROWSER TESTING
+---------------
+• BrowserStack: https://www.browserstack.com/
+• CrossBrowserTesting: https://crossbrowsertesting.com/
+• LambdaTest: https://www.lambdatest.com/

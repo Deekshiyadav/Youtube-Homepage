@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+}
+body{
+  font-family: "Roboto";
+}
+header{
+  display:flex;
+  justify-content: space-between;
+  padding:10px 32px;
+}
+.logoWrapper{
+  display:flex;
+  align-items: center;
+  gap:10px;
+}
+
+.searchWrapper{
+  display:flex;
+  gap:16px;
+}
+.searchInputWrapper{
+  display: flex;
+  background-color:#eeeeee;
+  width:650px;
+  border:1px solid #eeeeee;
+  border-radius: 32px;
+}
+.searchInputWrapper input{
+ border: none; 
+ outline:none;
+ padding:5px 10px;
+ width:85%;
+ border-radius: 32px 0 0 32px;
+}
+.searchInputWrapper img{
+  margin:auto;
+}
+.icon{
+  width:28px;
+}
+.mic{
+  background-color: #eeeeee;
+  width:40px;
+  height:40px;
+  border-radius: 50%;
+  padding:12px;
+
+}
+.profilepic{
+  width:35px;
+  height:35px;
+  border-radius: 50%;
+}
+.buttonWrapper{
+  display:flex;
+  gap:16px;
+}
+.buttonWrapper button{
+  border: none;
+  border-radius: 10px;
+  padding :6px 20px;
+  font-weight: bold;
+  display:flex;
+  align-items: center;
+  gap:6px;
+}
+.mainContent{
+  display: flex;
+}
+.sidebar{
+  padding:8px;
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  gap:32px;
+
+}
+.navItem{
+  text-align: center;
+}
+.navItem{
+  width:28px;
+}
+.videoSection{
+  width:100%;
+  padding:8px 16px;
+}
+.pillsWrapper{
+  display: flex;
+  justify-content:space-between ;
+}
+.pill{
+  background: #eeeeee;
+  padding:6px 10px;
+  border-radius: 8px;
+  font-weight: 450;
+  font-size: 14px;
+}
+.active{
+  background-color: black;
+  color: white;
+}
+
+.thumbnailWrapper img{
+  max-width:100%;
+  border-radius: 10px;
+}
+.thumbnailWrapper{
+  position:relative;
+  
+}
+.thumbnailWrapper p{
+  position:absolute;
+  bottom:12px;
+  right:12px;
+  color:black;
+  background: white;
+  font-size: 14px;
+  padding:2px 4px;
+}
+.videoDetails{
+  display:flex;
+  gap:16px;
+  justify-content: space-between;
+  align-items: start;
+  margin-top: 8px;
+}
+.channelProfile{
+width:35px;
+height:35px;
+border-radius: 50%;
+}
+.videoDetails{
+  display:flex;
+  gap:16px;
+  margin-bottom:4px;
+  align-items: start;
+}
+.videoDetails h3{
+  font-size:16px;
+  margin-bottom:4px;
+}
+.videoDetails p{
+  color:rgb(92, 92, 92);
+  font-size:14px;
+  margin-bottom:4px;
+
+}
+.videosContainer{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr)) ;
+  padding:16px 16px;
+  grid-gap:16px
+}
+@media screen and (max-width:700px){
+.sidebar{
+  display: none;
+}  
+.buttonWrapper{
+  display: none;
+}
+.searchInputWrapper{
+  width: auto;
+}
+header{
+  padding: 8px;
+  gap:10px;
+}
+header .logo{
+  width:100px;
+
+}
+.pillsWrapper{
+  overflow-x:scroll ;
+  gap:8px;
+}
+.pill{
+  min-width: fit-content;
+}
+}
